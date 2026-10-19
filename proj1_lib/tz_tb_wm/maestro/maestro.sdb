@@ -31,7 +31,7 @@
 				</tooloptions>
 				<vars>
 					<var>vdd
-						<value>0.8,0.7,0.5</value>
+						<value>0.8 0.7 0.5</value>
 					</var>
 					<var>vbl
 						<value>0.8</value>
