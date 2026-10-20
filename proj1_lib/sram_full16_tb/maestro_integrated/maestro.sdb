@@ -11,7 +11,7 @@
 				<tool>ADE</tool>
 				<tooloptions>
 					<option>cell
-						<value>sram_top_tb</value>
+						<value>sram_full16_tb</value>
 					</option>
 					<option>lib
 						<value>proj1_lib</value>
